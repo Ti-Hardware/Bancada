@@ -1,3 +1,4 @@
+```text
 hardware-support-toolkit/
 ├── README.md                  # Apresentação do projeto e índice rápido
 ├── boot-e-particionamento/
@@ -12,3 +13,4 @@ hardware-support-toolkit/
 └── windows-diagnostico/
     ├── otimizacao-e-logs/     # Scripts .bat / PowerShell de limpeza e diagnóstico
     └── bios-e-armazenamento/  # Guias rápidos de NVMe, UEFI e recuperação
+```
