@@ -20,16 +20,24 @@ O conteúdo nasceu da experiência real em assistência técnica e da necessidad
 
 #### Configuração e testes
 
-- [GoDEX BPX520 - configuração para fita de cetim](Impressoras/configuraçoes%20para%20testes/GoDEX%20BPX520%20(Fita%20de%20Cetim).md)  
+- [GoDEX BPX520 - configuração para fita de cetim](Impressoras/configura%C3%A7%C3%B5es%20para%20testes/GoDEX%20BPX520%20(Fita%20de%20Cetim).md)  
   Configuração de mídia contínua, ribbon de resina, temperatura, velocidade, impressão térmica e manutenção.
 
 #### Solução de problemas
 
-- [Bematech MP-4200 TH - recuperação de firmware e spooler](Impressoras/troubleshoting/bematech%204200/pop-bematech-mp4200-th-adv-recuperacao-firmware.md)  
+- [Bematech MP-4200 TH - recuperação de firmware e spooler](Impressoras/troubleshooting/bematech%204200/pop-bematech-mp4200-th-adv-recuperacao-firmware.md)  
   Diagnóstico para placas Standard e ADV, recuperação via SAM-BA, sensores ópticos e configuração do Windows.
 
-- [Elgin i9/i9 FULL - sensor, guilhotina e firmware](Impressoras/troubleshoting/elgin%20i9/firmaware.md)  
+- [Elgin i9/i9 FULL - sensor, guilhotina e firmware](Impressoras/troubleshooting/elgin%20i9/firmware.md)  
   Procedimento para erros após atualização, travamento da guilhotina e incompatibilidade de firmware.
+
+#### Rede e compartilhamento
+
+- [Impressoras Wi-Fi no Android](Impressoras/rede/mobile.md)  
+  Diagnóstico de impressoras que aparecem no aplicativo do fabricante, mas não nos aplicativos Android.
+
+- [Materiais para compartilhamento de impressoras](Impressoras/Compartilhar%20impressora/)  
+  Guia, troubleshooting de impressoras Zebra e ferramentas para configurar servidor, cliente e impressoras de rede.
 
 ### Sistemas operacionais
 
@@ -45,12 +53,24 @@ O conteúdo nasceu da experiência real em assistência técnica e da necessidad
 Bancada/
 ├── README.md
 ├── Impressoras/
-│   ├── configuraçoes para testes/
+│   ├── configurações para testes/
+│   │   └── GoDEX BPX520 (Fita de Cetim).md
+│   ├── Compartilhar impressora/
+│   │   ├── Compartilhar impressora.docx
+│   │   ├── Ferramentas_Rede_Impressao_v3.bat
+│   │   ├── script_corrige_erros_compartilhar_impressora.bat
+│   │   ├── script_corrige_erros_compartilhar_impressora - atualizado.bat
+│   │   └── Troubleshooting_Zebra_Rede_Completo_v2.pdf
 │   ├── rede/
-│   └── troubleshoting/
+│   │   └── mobile.md
+│   └── troubleshooting/
 │       ├── bematech 4200/
+│       │   └── pop-bematech-mp4200-th-adv-recuperacao-firmware.md
 │       └── elgin i9/
+│           └── firmware.md
 └── Sistemas Operacionais/
+    ├── troubleshooting-remapeamento-teclado-abnt2.md
+    └── windows11.md
 ```
 
 ## Como usar a documentação
